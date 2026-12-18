@@ -1,1 +1,1 @@
-{"name":"Exam Timer","short_name":"Exam Timer","start_url":".","display":"standalone","background_color":"#0e1620","theme_color":"#0e1620","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{"name":"Exam Timer","short_name":"Exam Timer","start_url":".","display":"standalone","background_color":"#0e1620","theme_color":"#0e1620","icons":[{"src":"icon.png","sizes":"1024x1024","type":"image/png","purpose":"any maskable"}]}

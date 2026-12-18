@@ -29,3 +29,7 @@ Exam countdown, stopwatch aur ghadi ek hi app mein. Ret ghadi, block aur digital
 - App ka data phone mein hi save hota hai (localStorage).
 - Fonts (Sora, Orbitron) internet se aate hain. Bina internet ke phone ka normal font dikhega.
 - Play Store par daalna ho to alag se signed release APK chahiye hoga.
+
+## Custom app icon
+
+The selected CA Exam Timer icon is included at `assets/icon-only.png` (1024x1024). The GitHub Actions workflow generates Android launcher icons automatically. To change it later, replace this file with another square PNG and run the workflow again.
