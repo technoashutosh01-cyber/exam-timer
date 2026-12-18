@@ -1,6 +1,0 @@
-{
-  "appId": "com.examtimer.app",
-  "appName": "Exam Timer",
-  "webDir": "docs",
-  "android": { "backgroundColor": "#0e1620" }
-}
